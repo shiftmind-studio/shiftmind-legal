@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="googlebot" content="noindex, nofollow" />
+  <title>ShiftMind — Informations Légales & Confidentialité / Legal & Privacy</title>
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --card: #161618;
+      --border: #2a2a2e;
+      --text: #f2f2f7;
+      --muted: #9a9aa2;
+      --accent: #3e6ae1;
+      --gold: #ffb800;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
+    .brand span { color: var(--accent); }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+    }
+    button.lang-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    button.lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    nav a:hover { border-color: var(--accent); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 0;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    h3 { font-size: 1.05rem; margin-top: 20px; color: #fff; }
+    p, li { color: var(--muted); font-size: 0.96rem; }
+    strong { color: var(--text); }
+    .disclaimer-box {
+      background: rgba(255, 184, 0, 0.08);
+      border: 1px solid rgba(255, 184, 0, 0.35);
+      border-radius: 12px;
+      padding: 16px;
+      margin: 16px 0;
+    }
+    .disclaimer-box p { color: #f5e6c4; margin: 0; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 32px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">SHIFT<span>MIND</span> — Legal</div>
+      <div class="lang-switch">
+        <button id="btn-fr" class="lang-btn active" onclick="setLang('fr')">Français</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ==================== VERSION FRANÇAISE ==================== -->
+    <div id="content-fr">
+      <nav>
+        <a href="#mentions-legales">1. Mentions Légales</a>
+        <a href="#confidentialite">2. Politique de Confidentialité</a>
+        <a href="#cgu-cgv">3. CGU &amp; CGV</a>
+      </nav>
+
+      <section id="mentions-legales">
+        <h2>1. Mentions Légales</h2>
+        <p>Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (LCEN), il est précisé aux utilisateurs de l'application mobile <strong>ShiftMind</strong> l'identité des différents intervenants :</p>
+        <ul>
+          <li><strong>Éditeur de l'application :</strong> ALBINA Jeremie, Entrepreneur Individuel (régime micro-entrepreneur).</li>
+          <li><strong>Numéro SIRET :</strong> [TON NUMÉRO SIRET]</li>
+          <li><strong>Adresse professionnelle :</strong> 17 rue Marechal Gallieni, 78800 Houilles, France.</li>
+          <li><strong>Contact support :</strong> <a href="mailto:shiftmindsupport@gmail.com" style="color: var(--accent);">shiftmindsupport@gmail.com</a></li>
+          <li><strong>Hébergement des pages légales :</strong> GitHub, Inc. — 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis.</li>
+        </ul>
+
+        <h3>Propriété intellectuelle &amp; Clause de non-affiliation</h3>
+        <div class="disclaimer-box">
+          <p><strong>Avertissement :</strong> ShiftMind est une application indépendante à but éducatif et de divertissement. Elle n'est ni affiliée, ni sponsorisée, ni approuvée par aucun constructeur automobile, écurie, fédération sportive ou entreprise mentionnée. Toutes les marques, dénominations commerciales et références citées restent la propriété exclusive de leurs détenteurs respectifs.</p>
+        </div>
+        <p>L'architecture logicielle, le code source, les textes des questions, l'interface graphique et l'identité sonore de ShiftMind sont protégés par le droit d'auteur. Toute reproduction ou extraction non autorisée est interdite.</p>
+      </section>
+
+      <section id="confidentialite">
+        <h2>2. Politique de Confidentialité (RGPD)</h2>
+        <p><em>Dernière mise à jour : Décembre 2026</em></p>
+        <p>La protection de votre vie privée est au cœur de la conception de <strong>ShiftMind</strong>. L'application fonctionne sans création de compte utilisateur et sans collecte de données personnelles nominatives.</p>
+
+        <h3>2.1 Données enregistrées localement sur votre appareil</h3>
+        <p>Votre progression (scores, niveaux, XP, trophées débloqués, série du Défi du Jour, préférences de langue et réglages audio) est stockée <strong>exclusivement en local sur votre téléphone</strong>. Ces données ne sont transmises à aucun serveur externe appartenant à l'éditeur.</p>
+
+        <h3>2.2 Achats intégrés et services tiers</h3>
+        <p>L'application propose des contenus additionnels optionnels (packs thématiques et modes de jeu) via les plateformes officielles <strong>Google Play</strong> et <strong>Apple App Store</strong> (avec l'appui technique éventuel de <strong>RevenueCat</strong>). Dans ce cadre strict, des identifiants techniques anonymes et l'historique des transactions sont traités uniquement pour valider et restaurer vos achats.</p>
+        <p><strong>Aucune publicité ciblée, aucun courtier en données et aucun suivi publicitaire inter-applications</strong> ne sont utilisés dans ShiftMind.</p>
+
+        <h3>2.3 Vos droits et suppression des données</h3>
+        <p>Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez d'un droit d'accès, de rectification et d'effacement de vos données. Comme votre progression est stockée localement, vous pouvez la réinitialiser à tout moment depuis les paramètres de l'application ou en la désinstallant. Pour toute question relative à vos achats ou à la confidentialité, contactez : <strong>shiftmindsupport@gmail.com</strong>.</p>
+      </section>
+
+      <section id="cgu-cgv">
+        <h2>3. Conditions Générales d'Utilisation et de Vente (CGU / CGV)</h2>
+
+        <h3>3.1 Objet et licence d'utilisation</h3>
+        <p>Les présentes conditions régissent l'utilisation de l'application mobile <strong>ShiftMind</strong>. L'éditeur concède à l'utilisateur une licence personnelle, non exclusive, non transférable et révocable d'utilisation de l'application à des fins strictement privées et non commerciales.</p>
+
+        <h3>3.2 Achats intégrés (Contenus numériques)</h3>
+        <p>L'accès de base à ShiftMind est gratuit. L'utilisateur peut acquérir des contenus numériques additionnels (packs de questions ou modes de jeu) sous forme d'achats intégrés uniques (non consommables). Les prix sont affichés toutes taxes comprises (TTC) dans la devise locale de l'utilisateur avant toute confirmation de paiement.</p>
+
+        <h3>3.3 Paiement, livraison et droit de rétractation</h3>
+        <p>Les paiements sont traités exclusivement par <strong>Google Play</strong> ou l'<strong>Apple App Store</strong>. Le contenu numérique est débloqué immédiatement après validation du paiement.</p>
+        <p>Conformément à l'article L.221-28 du Code de la consommation français, l'utilisateur reconnaît que la fourniture immédiate d'un contenu numérique non fourni sur un support matériel commence dès la validation de l'achat, et renonce expressément à son droit de rétractation une fois le déblocage effectué. Toute demande de remboursement exceptionnel relève des politiques propres à Google Play ou Apple.</p>
+
+        <h3>3.4 Disponibilité et droit applicable</h3>
+        <p>L'éditeur s'efforce d'assurer la disponibilité et la mise à jour régulière de l'application, sans garantie d'absence totale d'anomalies techniques. Les présentes conditions sont régies par le droit français.</p>
+      </section>
+    </div>
+
+    <!-- ==================== ENGLISH VERSION ==================== -->
+    <div id="content-en" class="hidden">
+      <nav>
+        <a href="#legal-notice">1. Legal Notice</a>
+        <a href="#privacy-policy">2. Privacy Policy</a>
+        <a href="#terms-of-use">3. Terms of Use &amp; Sale</a>
+      </nav>
+
+      <section id="legal-notice">
+        <h2>1. Legal Notice</h2>
+        <p>In accordance with French Law No. 2004-575 of June 21, 2004 (LCEN), the publisher of the <strong>ShiftMind</strong> mobile application is identified as follows:</p>
+        <ul>
+          <li><strong>Publisher:</strong> ALBINA Jeremie, Sole Proprietor (Entrepreneur Individuel — French Micro-Entrepreneur).</li>
+          <li><strong>SIRET Registration Number:</strong> [TON NUMÉRO SIRET]</li>
+          <li><strong>Business Address:</strong> 17 rue Marechal Gallieni; 78800 Houilles, France.</li>
+          <li><strong>Support Email:</strong> <a href="mailto:shiftmindsupport@gmail.com" style="color: var(--accent);">shiftmindsupport@gmail.com</a></li>
+          <li><strong>Legal Pages Hosting:</strong> GitHub, Inc. — 88 Colin P Kelly Jr St, San Francisco, CA 94107, United States.</li>
+        </ul>
+
+        <h3>Intellectual Property &amp; Non-Affiliation Disclaimer</h3>
+        <div class="disclaimer-box">
+          <p><strong>Disclaimer:</strong> ShiftMind is an independent educational and entertainment trivia application. It is not affiliated with, sponsored by, or endorsed by any automotive manufacturer, racing team, sports federation, or company mentioned. All trademarks, brand names, and references remain the exclusive property of their respective owners.</p>
+        </div>
+        <p>The software architecture, source code, quiz questions, user interface, and audio assets of ShiftMind are protected by copyright laws. Any unauthorized reproduction or extraction is prohibited.</p>
+      </section>
+
+      <section id="privacy-policy">
+        <h2>2. Privacy Policy (GDPR)</h2>
+        <p><em>Last updated: December 2026</em></p>
+        <p>Your privacy is a core principle of <strong>ShiftMind</strong>. The application operates without user account registration and does not collect personally identifiable information.</p>
+
+        <h3>2.1 Locally Stored Data</h3>
+        <p>Your game progress (scores, levels, XP, unlocked trophies, Daily Challenge streaks, language preferences, and audio settings) is stored <strong>exclusively locally on your device</strong>. This data is never transmitted to any external server owned by the publisher.</p>
+
+        <h3>2.2 In-App Purchases &amp; Third-Party Services</h3>
+        <p>ShiftMind offers optional digital content (themed question packs and game modes) through the official <strong>Google Play</strong> and <strong>Apple App Store</strong> platforms (with optional technical support from <strong>RevenueCat</strong>). Strictly for purchase validation and restoration, anonymous technical identifiers and transaction records are processed by these payment providers.</p>
+        <p><strong>No targeted advertising, no data brokers, and no cross-app tracking</strong> are used in ShiftMind.</p>
+
+        <h3>2.3 Your Rights &amp; Data Deletion</h3>
+        <p>Under the General Data Protection Regulation (GDPR), you have the right to access, rectify, and erase your data. Because game progress is stored locally, you can reset it anytime from the app settings or delete it completely by uninstalling the app. For any privacy or purchase inquiries, contact: <strong>shiftmindsupport@gmail.com</strong>.</p>
+      </section>
+
+      <section id="terms-of-use">
+        <h2>3. Terms of Use &amp; Sale</h2>
+
+        <h3>3.1 Scope &amp; License</h3>
+        <p>These terms govern your use of the <strong>ShiftMind</strong> mobile application. The publisher grants you a personal, non-exclusive, non-transferable, revocable license to use the application for private, non-commercial entertainment purposes.</p>
+
+        <h3>3.2 In-App Purchases (Digital Content)</h3>
+        <p>Basic access to ShiftMind is free. Users may purchase optional digital content (question packs or game modes) as one-time non-consumable in-app purchases. All prices are displayed inclusive of applicable taxes in your local store currency prior to payment confirmation.</p>
+
+        <h3>3.3 Payment, Delivery &amp; Right of Withdrawal</h3>
+        <p>Payments are processed exclusively by <strong>Google Play</strong> or the <strong>Apple App Store</strong>. Digital content is unlocked immediately upon payment confirmation.</p>
+        <p>In accordance with Article L.221-28 of the French Consumer Code (and applicable EU consumer regulations), by confirming an in-app purchase, you consent to the immediate delivery of digital content and expressly waive your 14-day right of withdrawal once unlocking has begun. Refund requests are subject to Google Play or Apple App Store policies.</p>
+
+        <h3>3.4 Governing Law</h3>
+        <p>These terms are governed by and construed in accordance with the laws of France.</p>
+      </section>
+    </div>
+
+    <footer>
+      &copy; 2026 ShiftMind — ALBINA Jeremie. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const fr = document.getElementById('content-fr');
+      const en = document.getElementById('content-en');
+      const btnFr = document.getElementById('btn-fr');
+      const btnEn = document.getElementById('btn-en');
+
+      if (lang === 'en') {
+        fr.classList.add('hidden');
+        en.classList.remove('hidden');
+        btnEn.classList.add('active');
+        btnFr.classList.remove('active');
+        document.documentElement.lang = 'en';
+      } else {
+        en.classList.add('hidden');
+        fr.classList.remove('hidden');
+        btnFr.classList.add('active');
+        btnEn.classList.remove('active');
+        document.documentElement.lang = 'fr';
+      }
+    }
+
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('fr')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
